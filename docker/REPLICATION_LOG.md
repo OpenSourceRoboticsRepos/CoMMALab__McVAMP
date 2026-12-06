@@ -103,7 +103,8 @@ OMPL with pinocchio), which supports the paper's "100-2000x" claim.
 ## How to reproduce
 
 ```bash
-cd /data/ecervera/OSRR/IROS/2026/repos/CoMMALab__McVAMP
+git clone --recurse-submodules -b osrr-replication https://github.com/OpenSourceRoboticsRepos/CoMMALab__McVAMP.git
+cd CoMMALab__McVAMP
 docker build --progress=plain -t osrr/commalab__mcvamp:demo .
 docker run --rm --name osrr_mcvamp osrr/commalab__mcvamp:demo                # ~2-3 min, RESULT line at the end
 docker run --rm --name osrr_mcvamp -e FULL=1 -e OMPL_TIME=100 osrr/commalab__mcvamp:demo
