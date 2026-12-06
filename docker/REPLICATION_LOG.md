@@ -10,7 +10,7 @@ ros: none
 upstream_docker: none
 replication_files: CLAUDE.md, Dockerfile, docker/run_demo.sh
 base_image: ubuntu:24.04
-gpu_required: no
+gpu_required: "no"
 data: bundled (maze/line/plane benchmark problem JSONs, shelves; vamp submodule cloned at pinned commit 6b454dc)
 demo: maze benchmark (100 problems), line/plane benchmarks, McVAMP vs OMPL (compiled projection and pinocchio) on the shared maze and sphere-cage problems, bimanual iiwa and Digit whole-body quick runs
 run_command: docker build --progress=plain -t osrr/commalab__mcvamp:demo . && docker run --rm --name osrr_mcvamp osrr/commalab__mcvamp:demo
@@ -20,7 +20,7 @@ fixes: submodules are SSH URLs -> clone vamp over https at pinned commit; OMPL 1
 image_size: 1.05 GB
 build_minutes: 10
 work_minutes: 55
-date: 2026-12-06
+date: "2026-12-06"
 ---
 
 ## Summary
